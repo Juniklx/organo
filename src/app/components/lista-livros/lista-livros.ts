@@ -1,10 +1,11 @@
 import { Component, OnInit } from '@angular/core';
 import { GeneroLiterario, Livro } from '../livro/livro-interface';
 import { livros } from '../../mock-livros';
+import { GeneroLiterarioComponent } from '../genero-literario/genero-literario';
 
 @Component({
   selector: 'app-lista-livros',
-  imports: [],
+  imports: [GeneroLiterarioComponent],
   templateUrl: './lista-livros.html',
   styleUrl: './lista-livros.css',
 })
@@ -48,5 +49,6 @@ export class ListaLivros implements OnInit {
         livros: this.livrosPorGenero.get('tecnicos') ?? [],
       },
     ];
+    console.log(this.livrosPorGenero);
   }
 }
