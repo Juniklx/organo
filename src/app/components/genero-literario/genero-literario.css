@@ -21,6 +21,7 @@
     font-weight: var(--font-weight-normal);
     line-height: 38px;
     text-align: center;
+    padding-bottom: 30px
 }
 
 .sem-livros img {

@@ -1,4 +1,4 @@
-<section>
+<section [ngClass]="livro().genero.id" >
     <button class="favorito-btn" [class.favorito]="livro().favorito" (click)="alternarFavorito()">
         <svg 
         [attr.fill]="livro().favorito ? 'currentColor' : 'none'"
