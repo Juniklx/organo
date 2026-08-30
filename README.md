@@ -1,59 +1,56 @@
-# Organo
+# 📚 Organo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.34.
+Aplicação web desenvolvida com **Angular**, criada durante o curso de **Formação Angular** da [Alura](https://www.alura.com.br/), como projeto prático para consolidar conceitos de componentização, comunicação entre componentes, diretivas de controle de fluxo e boas práticas com Angular CLI.
 
-## Development server
+O Organo é um catálogo para **organizar uma estante pessoal de livros**, agrupando o acervo por gênero literário e permitindo marcar títulos como favoritos.
 
-To start a local development server, run:
+## ✨ Funcionalidades
 
-```bash
-ng serve
-```
+- Listagem de livros organizados por gênero literário (Romance, Mistério, Fantasia, Ficção Científica, Técnicos)
+- Marcação de livros como favoritos, com atualização visual instantânea
+- Mensagem ilustrada exibida quando um gênero ainda não possui livros cadastrados
+- Interface totalmente componentizada, com cabeçalho, rodapé e cards reutilizáveis
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🛠️ Tecnologias utilizadas
 
-## Code scaffolding
+- [Angular](https://angular.dev/) 20 (standalone components, `input()` signals)
+- TypeScript
+- HTML5 & CSS3
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🚀 Como executar o projeto
 
-```bash
-ng generate component component-name
-```
+Pré-requisitos: [Node.js](https://nodejs.org/) e o [Angular CLI](https://angular.dev/tools/cli) instalados.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+\`\`\`
+# Clone o repositório
+git clone https://github.com/Juniklx/organo.git
 
-```bash
-ng generate --help
-```
+# Acesse a pasta do projeto
+cd organo
 
-## Building
+# Instale as dependências
+npm install
 
-To build the project run:
+# Rode o servidor de desenvolvimento
+npm start
+\`\`\`
 
-```bash
-ng build
-```
+Depois, abra o navegador em `http://localhost:4200/`. A aplicação recarrega automaticamente a cada alteração nos arquivos-fonte.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## 🧪 Testes
 
-## Running unit tests
+\`\`\`bash
+npm test
+\`\`\`
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Executa os testes unitários via [Karma](https://karma-runner.github.io).
 
-```bash
-ng test
-```
+## 📚 Sobre o projeto
 
-## Running end-to-end tests
+Este projeto foi desenvolvido como parte do curso de Angular da Alura, com foco no aprendizado prático de:
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Componentes standalone e `input()` signals do Angular 20
+- Comunicação e reaproveitamento de componentes (`LivroComponent` dentro de `GeneroLiterarioComponent`)
+- Diretivas de controle de fluxo (`@for`, `@if`/`@else`)
+- Organização de dados com `Map` para agrupar livros por gênero
+- Estilização condicional com `[ngClass]`
